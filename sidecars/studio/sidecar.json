@@ -1,0 +1,29 @@
+{
+  "command": "node",
+  "args": [
+    "main.mjs"
+  ],
+  "env": {},
+  "restart_policy": "always",
+  "display_name": "Multi-Provider Studio",
+  "description": "Configure external LLM providers, fetch model catalogs, tune 90% auto-compact limits, and test models inside Antigravity's Auxiliary Side Pane.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "Multi-Provider Studio",
+    "views": [
+      {
+        "path": "/?tab=providers",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "LLM Providers"
+      },
+      {
+        "path": "/?tab=catalog",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "Model Catalog"
+      }
+    ]
+  }
+}

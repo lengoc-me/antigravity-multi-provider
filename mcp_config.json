@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "amp": {
+      "command": "node",
+      "args": [
+        "./dist/mcp-server.min.mjs"
+      ],
+      "cwd": ".",
+      "env": {}
+    }
+  }
+}

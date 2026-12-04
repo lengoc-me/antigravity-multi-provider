@@ -1,0 +1,11 @@
+{
+  "mp-session-pin": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./dist/hook-pre-invocation.min.mjs",
+        "timeout": 120
+      }
+    ]
+  }
+}

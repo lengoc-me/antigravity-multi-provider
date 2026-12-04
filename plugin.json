@@ -1,0 +1,18 @@
+{
+  "name": "antigravity-multi-provider",
+  "displayName": "Multi-Provider Studio",
+  "version": "2.2.3",
+  "description": "Antigravity plugin with Studio, explicit /mp:use direct turns and a loopback BYOM gateway for CLI, IDE and Desktop.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "lengoc-me",
+    "url": "https://github.com/lengoc-me"
+  },
+  "homepage": "https://github.com/lengoc-me/antigravity-multi-provider",
+  "repository": "https://github.com/lengoc-me/antigravity-multi-provider",
+  "suggestedPrompts": [
+    "/mp-studio Open Multi-Provider Studio in the Auxiliary Side Pane to configure providers and models.",
+    "/mp-use gemini-2.5-pro",
+    "/mp-council Compare 3 external models in parallel on an architectural trade-off."
+  ]
+}

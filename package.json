@@ -1,0 +1,40 @@
+{
+  "name": "antigravity-multi-provider",
+  "version": "2.2.3",
+  "description": "Antigravity plugin and loopback BYOM gateway for OpenAI and Anthropic providers across CLI, IDE and Desktop.",
+  "license": "Elastic-2.0",
+  "type": "module",
+  "author": {
+    "name": "lengoc-me",
+    "url": "https://github.com/lengoc-me"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lengoc-me/antigravity-multi-provider.git"
+  },
+  "homepage": "https://github.com/lengoc-me/antigravity-multi-provider",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "antigravity-multi-provider": "./bin/cli.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "agy",
+    "sidecar",
+    "mcp",
+    "llm-gateway",
+    "multi-provider",
+    "openrouter",
+    "cliproxyapi",
+    "ollama"
+  ],
+  "scripts": {
+    "start": "node ./bin/cli.mjs serve",
+    "studio": "node ./bin/cli.mjs studio",
+    "gateway": "node ./bin/cli.mjs gateway",
+    "mcp": "node ./dist/mcp-server.min.mjs"
+  }
+}
